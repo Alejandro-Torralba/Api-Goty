@@ -28,7 +28,7 @@ class MainActivity : ComponentActivity() {
                 val gotyViewModel: GotyViewModel = viewModel()
 
                 LaunchedEffect(Unit) {
-                    gotyViewModel.cargarLista()
+                    gotyViewModel.iniciar()
                 }
 
                 GotyApp(gotyViewModel)
