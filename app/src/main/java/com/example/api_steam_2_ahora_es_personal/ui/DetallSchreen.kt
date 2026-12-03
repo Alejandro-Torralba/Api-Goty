@@ -72,10 +72,12 @@ fun DetallSchreen(
                 contentDescription = "imagen de ${juego.titulo}",
                 modifier = Modifier.fillMaxWidth()
             )
+
             Text(
                 text = "Sinopsis",
                 style = MaterialTheme.typography.titleLarge
             )
+
             Text("${juego.sinopsis}")
 
             Spacer(Modifier.width(8.dp))
